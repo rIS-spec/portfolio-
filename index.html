@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arish Mahammad — Portfolio</title>
+  <meta name="description" content="Portfolio of Arish Mahammad — aspiring Data Analyst, Data Engineer, and AI Engineer." />
+  <style>
+    /* Simple, clean yellow/white hero layout inspired by the sample */
+    :root{--bg:#ffffff;--accent:#f6c100;--text:#0b1220;--muted:#6b7280;--card:#ffffff;--maxw:1100px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial;color:var(--text);background:linear-gradient(180deg,#fff,#f7f7f8)}
+    a{color:var(--text);text-decoration:none}
+    .nav{background:#fff;border-bottom:1px solid #eee}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    .nav-inner{display:flex;align-items:center;gap:16px}
+    .brand{font-weight:700;color:var(--accent);font-size:20px}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;align-items:center;gap:32px;padding:48px 0}
+    @media(max-width:880px){.hero{grid-template-columns:1fr;padding:32px 16px} .hero-right{order:-1}}
+    .hero-left h1{font-size:40px;margin:0 0 6px}
+    .subtitle{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn-primary{background:var(--accent);padding:12px 18px;border-radius:8px;color:#061018;font-weight:700}
+    .btn-outline{padding:10px 16px;border-radius:8px;border:1px solid #e6e6e6;color:var(--text)}
+
+    .hero-right{display:flex;justify-content:center}
+    .profile{width:360px;height:360px;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(15,18,32,0.08);background:#ddd}
+    .profile img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* features */
+    .features{display:flex;gap:18px;margin-top:28px}
+    .feat{flex:1;background:#fff;padding:20px;border-radius:10px;border:1px solid #f0eee9;text-align:center}
+    .feat h4{margin:6px 0;color:var(--text)}
+    .feat p{margin:0;color:var(--muted);font-size:14px}
+
+    main{padding:28px 0}
+    .section{margin-bottom:26px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    @media(max-width:880px){.projects{grid-template-columns:1fr}}
+    .project{background:#fff;border-radius:10px;padding:14px;border:1px solid #f0efe9}
+    .project a.repo{color:var(--accent);font-weight:700}
+
+    aside{padding-left:18px}
+    .sidebar{background:#fff;border-radius:10px;padding:16px;border:1px solid #f0efe9}
+
+    footer{padding:36px 0;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">arish_portfolio</div>
+      <div style="margin-left:auto;color:var(--muted)">Aspiring Data Analyst • Data Engineer • AI Engineer</div>
+    </div>
+  </nav>
+
+  <header class="container hero">
+    <div class="hero-left">
+      <h1>Arish Mahammad</h1>
+      <div style="font-weight:600;color:#111;margin-bottom:8px">Data Analyst • Data Engineer • AI Engineer</div>
+      <div class="subtitle">B.Tech CSE (Data Science) — Institute of Engineering and Management, New Town (2024 - 2028). I build SQL data warehouses, data pipelines, and machine learning models. I tell stories with data.</div>
+      <div class="cta">
+        <a class="btn-primary" href="mailto:arishmahammad8@qmail.com">Hire / Contact</a>
+        <a class="btn-outline" href="#projectsList">See Projects</a>
+      </div>
+
+      <div class="features" aria-hidden="true">
+        <div class="feat"><div style="font-size:20px;font-weight:700;color:var(--accent)">SQL</div><h4>Data Warehousing</h4><p>ETL, queries, optimised reports</p></div>
+        <div class="feat"><div style="font-size:20px;font-weight:700;color:var(--accent)">ML</div><h4>Modeling</h4><p>Classification, CNNs, evaluation</p></div>
+        <div class="feat"><div style="font-size:20px;font-weight:700;color:var(--accent)">Python</div><h4>Tools</h4><p>Pandas, NumPy, Streamlit</p></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- user photo: local path (already uploaded) -->
+      <div class="profile">
+        <img src="assets\WhatsApp Image 2025-11-21 at 13.17.01_f39c0fad.jpg" alt="Arish Mahammad">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section" id="projectsList">
+      <h2 style="margin-bottom:10px">Selected Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Netflix Data Analysis (SQL)</h3>
+          <p class="muted">Exploratory analysis — viewing patterns, ratings and country-wise trends. Built and optimised 15+ SQL queries.</p>
+          <a class="repo" href="https://github.com/rIS-spec/Netflix-Data-Analysis-using-SQL-project" target="_blank">View repository</a>
+        </div>
+
+        <div class="project">
+          <h3>E‑Commerce Analytics Data Warehouse</h3>
+          <p class="muted">Designed a SQL-based data warehouse; 20+ analytical queries for orders, revenue and customer behaviour.</p>
+          <a class="repo" href="https://github.com/rIS-spec/SQL_Projects" target="_blank">View repository</a>
+        </div>
+
+        <div class="project">
+          <h3>Iris Dataset — ML Classification</h3>
+          <p class="muted">KNN, Decision Tree, SVM — >95% test accuracy, cross-validation and visualisation.</p>
+          <a class="repo" href="https://github.com/rIS-spec/SQL_Projects" target="_blank">View repository</a>
+        </div>
+
+        <div class="project">
+          <h3>Online Bookstore — SQL</h3>
+          <p class="muted">Relational DB with business insights. 11 basic & 9 advanced queries for sales and inventory.</p>
+          <a class="repo" href="https://github.com/rIS-spec/SQL_Projects" target="_blank">View repository</a>
+        </div>
+      </div>
+      <p style="margin-top:12px;color:var(--muted)">Tip: To add more projects, copy a <code>.project</code> block and update title, description and repository link.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 320px;gap:18px">
+      <section class="section">
+        <h2>Certificates</h2>
+        <ul style="color:var(--muted)">
+          <li>SQL for Essentials (LinkedIn Learning [NASBA]) — Sep 2025</li>
+          <li>Databases and SQL for Data Science with Python (IBM) — Sep 2025</li>
+          <li>Mathematical Biostatistics Boot Camp (Johns Hopkins University) — Aug 2025</li>
+          <li>Data Analysis with Python (IBM) — Aug 2025</li>
+          <li>Programming in Python (Google) — Jul 2025</li>
+          <li>Data Visualization: Storytelling (LinkedIn Learning [NASBA]) — Sep 2025</li>
+        </ul>
+      </section>
+
+      <aside>
+        <div class="sidebar">
+          <h3>Skills</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">Python</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">SQL</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">Pandas</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">NumPy</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">Scikit-Learn</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">TensorFlow</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">Power BI</span>
+            <span style="background:#f7f5f0;padding:8px 10px;border-radius:8px;font-weight:600">Streamlit</span>
+          </div>
+
+          <h3 style="margin-top:14px">Contact</h3>
+          <div style="color:var(--muted);font-size:14px">
+            Email: <a href="mailto:arishmahammad8@qmail.com">arishmahammad8@qmail.com</a><br>
+            LinkedIn: <a href="https://www.linkedin.com/in/arish-m-227002242" target="_blank">arish-m-227002242</a><br>
+            GitHub: <a href="https://github.com/rIS-spec" target="_blank">rlS-spec</a>
+          </div>
+
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    Built by Arish Mahammad — aspiring Data Analyst • Data Engineer • AI Engineer.
+  </footer>
+
+  <!-- Notes:
+       - This file expects the photo at /mnt/data/IMG-20251012-WA0056.jpg (uploaded by you).
+       - When you push this to GitHub, move the photo into an `assets/` folder and update the <img> src to a relative path (./assets/IMG-...).
+  -->
+</body>
+</html>
